@@ -108,9 +108,9 @@ void client(int wfd, int rfd) {
 
 
 ## OUTPUT
-```
+
 <img width="377" height="137" alt="591226886-557a3612-a5d2-41c8-b021-6d8b538ba1df" src="https://github.com/user-attachments/assets/91cef50b-2c1a-49d8-a822-6c2c88a3e8c8" />
-```
+
 
 # RESULT:
 The program is executed successfully.
